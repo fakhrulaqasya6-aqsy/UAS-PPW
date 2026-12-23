@@ -313,6 +313,19 @@ function resetAllFilters() {
   showToast('Pencarian dan filter direset ke semua destinasi.');
 }
 
+function closeMobileNav() {
+  if (!menuToggle || !mobileNav || mobileNav.hidden) return;
+  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
+  mobileNav.hidden = true;
+}
+
+function getModalFocusableElements() {
+  return Array.from(
+    modal.querySelectorAll('button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')
+  );
+}
+
 /* ============================================================
    Modal Detail Destinasi
    ============================================================ */
@@ -368,6 +381,7 @@ function syncTopicButtons() {
 
 function prefillInquiry(destinationName, topic = 'Informasi rute') {
   closeModal();
+  closeMobileNav();
 
   // Pastikan formulir terlihat jika sebelumnya menampilkan state sukses
   formSuccess.hidden = true;
@@ -476,11 +490,20 @@ function initEvents() {
   });
 
   mobileNav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
-      mobileNav.hidden = true;
-    });
+    link.addEventListener('click', closeMobileNav);
+  });
+
+  // Tutup menu ponsel jika pengguna klik di luar header atau memperlebar layar
+  document.addEventListener('click', (event) => {
+    if (!mobileNav.hidden && !header.contains(event.target)) {
+      closeMobileNav();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+      closeMobileNav();
+    }
   });
 
   // Search input
@@ -554,12 +577,28 @@ function initEvents() {
 
   // Keyboard shortcuts
   document.addEventListener('keydown', (event) => {
+    if (event.key === 'Tab' && !modal.hidden) {
+      const focusables = getModalFocusableElements();
+      if (focusables.length > 0) {
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+      return;
+    }
+
     if (event.key === 'Escape') {
       if (!modal.hidden) {
         closeModal();
       } else if (!mobileNav.hidden) {
-        menuToggle.setAttribute('aria-expanded', 'false');
-        mobileNav.hidden = true;
+        closeMobileNav();
+        menuToggle.focus();
       }
     }
 
