@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajah Wisata Pesisir: Pilih pengalaman alam, budaya, dan pesisir di Tanjungpinang dan Bintan. Data simulasi praktikum.">
+  <title>Jelajah Wisata Pesisir — Tanjungpinang &amp; Bintan</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230C4A54'/%3E%3Ccircle cx='44' cy='21' r='7' fill='%23E7B44A'/%3E%3Cpath d='M10 38c6-7 13-7 20 0s14 7 24-2v12H10V38z' fill='%237DD3CC' fill-opacity='.85'/%3E%3Cpath d='M10 46c7-6 15-6 22 0s14 5 22-1v9H10v-8z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+
+  <!-- Navigasi Utama -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda" aria-label="Jelajah Wisata Pesisir, kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#0C4A54"/>
+            <circle cx="24.5" cy="11.5" r="4" fill="#E6B24A"/>
+            <path d="M5 21.5C9.5 16.8 14 16.8 18 21.5C22 26.2 26.5 25.5 31 20.5" stroke="#8BD7D0" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M5 26.5C9.5 22.8 14 22.8 18 26.5C22 30.2 26.5 29.8 31 25.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">Jelajah Pesisir</span>
+          <span class="brand-sub">Tanjungpinang &amp; Bintan</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#destinasi" class="nav-link">Destinasi</a>
+        <a href="#pilihan" class="nav-link">Pilihan Tabel</a>
+        <a href="#akses" class="nav-link">Info Akses</a>
+        <a href="#formulir" class="btn btn-primary btn-sm">Tanya Rute</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navigasi ponsel" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#destinasi" class="mobile-nav-link">Destinasi Unggulan</a>
+        <a href="#pilihan" class="mobile-nav-link">Pilihan Destinasi</a>
+        <a href="#akses" class="mobile-nav-link">Info Akses &amp; Tips</a>
+        <a href="#formulir" class="btn btn-primary btn-block">Formulir Minat &amp; Rute</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten-utama">
+    <!-- Bagian Pembuka (Hero) -->
+    <section id="beranda" class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <img
+            src="assets/images/hero-pesisir.svg"
+            alt="Pemandangan pesisir laut jernih dan bebatuan granit di kawasan Tanjungpinang dan Bintan saat senja"
+            class="hero-media"
+            fetchpriority="high"
+          >
+          <div class="hero-overlay" aria-hidden="true"></div>
+
+          <div class="hero-content">
+            <div class="hero-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              Panduan Wisata Pesisir · Kepulauan Riau
+            </div>
+            <h1 class="hero-title">Jelajah Wisata Pesisir</h1>
+            <p class="hero-lead">
+              Pilih pengalaman alam, budaya, dan pesisir di Tanjungpinang dan Bintan.
+            </p>
+            <div class="hero-actions">
+              <a href="#destinasi" class="btn btn-light">
+                Lihat Destinasi
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4 10h12m0 0l-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#formulir" class="btn btn-glass">Tanyakan Rute &amp; Rombongan</a>
+            </div>
+          </div>
+
+          <div class="hero-highlights" aria-label="Ringkasan informasi halaman">
+            <div class="hero-stat">
+              <span class="hero-stat-value">3</span>
+              <span class="hero-stat-label">Destinasi Pilihan</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-value">3</span>
+              <span class="hero-stat-label">Kategori Wisata</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-value">Simulasi</span>
+              <span class="hero-stat-label">Data Praktikum UAS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel Pencarian & Filter Kategori -->
+    <section id="pencarian" class="search-dock-section" aria-label="Pencarian dan penyaringan kategori destinasi">
+      <div class="container">
+        <div class="search-dock">
+          <div class="search-row">
+            <div class="search-field">
+              <label class="sr-only" for="search-input">Cari destinasi wisata</label>
+              <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="5.8" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="Cari destinasi, kategori, atau informasi utama..."
+                autocomplete="off"
+              >
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+              <button
+                type="button"
+                id="search-clear"
+                class="search-clear"
+                aria-label="Hapus kata kunci pencarian"
+                hidden
+              >
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 4.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+
+            <button type="button" id="reset-filters-top" class="btn btn-outline-sm" hidden>
+              Reset Filter
+            </button>
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-group" role="group" aria-label="Saring berdasarkan kategori">
+              <span class="filter-label">Kategori:</span>
+              <div class="filter-pills" id="filter-pills">
+                <button type="button" class="filter-pill is-active" data-category="Semua" aria-pressed="true">
+                  <span>Semua</span>
+                  <span class="pill-count" data-count-for="Semua">3</span>
+                </button>
+                <button type="button" class="filter-pill" data-category="Alam" aria-pressed="false">
+                  <span class="pill-dot pill-dot-alam" aria-hidden="true"></span>
+                  <span>Alam</span>
+                  <span class="pill-count" data-count-for="Alam">1</span>
+                </button>
+                <button type="button" class="filter-pill" data-category="Budaya" aria-pressed="false">
+                  <span class="pill-dot pill-dot-budaya" aria-hidden="true"></span>
+                  <span>Budaya</span>
+                  <span class="pill-count" data-count-for="Budaya">1</span>
+                </button>
+                <button type="button" class="filter-pill" data-category="Ekowisata" aria-pressed="false">
+                  <span class="pill-dot pill-dot-ekowisata" aria-hidden="true"></span>
+                  <span>Ekowisata</span>
+                  <span class="pill-count" data-count-for="Ekowisata">1</span>
+                </button>
+              </div>
+            </div>
+
+            <p class="result-summary" id="result-summary" aria-live="polite">
+              Menampilkan <strong>3</strong> dari <strong>3</strong> destinasi
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tiga Kartu Informasi -->
+    <section id="destinasi" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Tiga Kartu Informasi</p>
+            <h2 class="section-title">Destinasi Unggulan Pesisir</h2>
+          </div>
+          <p class="section-desc">
+            Jelajahi pilihan wisata alam pantai, warisan sejarah budaya, dan ekowisata mangrove di kawasan Tanjungpinang dan Bintan.
+          </p>
+        </div>
+
+        <div class="cards-grid" id="cards-grid">
+          <!-- Kartu 1 (Fallback awal & dirender ulang secara dinamis oleh script.js) -->
+          <article class="destination-card" data-category="Alam">
+            <div class="card-media">
+              <img src="assets/images/pantai-trikora.svg" alt="Pantai Trikora dengan pasir putih, air jernih, dan batu granit di Bintan" loading="lazy">
+              <span class="badge badge-alam card-badge">Alam</span>
+              <span class="card-area">Bintan</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Pantai Trikora</h3>
+              <p class="card-text">Kenali pilihan rekreasi alam di kawasan pantai.</p>
+              <div class="card-meta">
+                <span class="meta-item">Aktivitas pantai</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <span class="meta-item">Setengah hari</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft btn-sm" data-open-modal="pantai-trikora">Lihat detail</button>
+                <button type="button" class="link-action" data-inquire="Pantai Trikora">Tanya rute</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article class="destination-card" data-category="Budaya">
+            <div class="card-media">
+              <img src="assets/images/pulau-penyengat.svg" alt="Arsitektur masjid kuning bersejarah di Pulau Penyengat, Tanjungpinang" loading="lazy">
+              <span class="badge badge-budaya card-badge">Budaya</span>
+              <span class="card-area">Tanjungpinang</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Pulau Penyengat</h3>
+              <p class="card-text">Temukan informasi sejarah dan budaya.</p>
+              <div class="card-meta">
+                <span class="meta-item">Sejarah dan budaya</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <span class="meta-item">3–4 jam</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft btn-sm" data-open-modal="pulau-penyengat">Lihat detail</button>
+                <button type="button" class="link-action" data-inquire="Pulau Penyengat">Tanya rute</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article class="destination-card" data-category="Ekowisata">
+            <div class="card-media">
+              <img src="assets/images/teluk-bakau.svg" alt="Jembatan kayu ekowisata mangrove di kawasan pesisir Teluk Bakau, Bintan" loading="lazy">
+              <span class="badge badge-ekowisata card-badge">Ekowisata</span>
+              <span class="card-area">Bintan</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Teluk Bakau</h3>
+              <p class="card-text">Lihat informasi wisata dan lingkungan pesisir.</p>
+              <div class="card-meta">
+                <span class="meta-item">Lingkungan pesisir</span>
+                <span class="meta-dot" aria-hidden="true"></span>
+                <span class="meta-item">2–3 jam</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft btn-sm" data-open-modal="teluk-bakau">Lihat detail</button>
+                <button type="button" class="link-action" data-inquire="Teluk Bakau">Tanya rute</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="cards-empty" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M16.5 16.5L21 21M8.5 11h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Destinasi tidak ditemukan</h3>
+          <p>Coba gunakan kata kunci lain atau tampilkan kembali semua kategori wisata.</p>
+          <button type="button" class="btn btn-primary btn-sm" data-reset-all>Reset Pencarian &amp; Filter</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabel Pilihan Destinasi -->
+    <section id="pilihan" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Pilihan Destinasi</p>
+            <h2 class="section-title">Perbandingan Ringkas Destinasi</h2>
+          </div>
+          <p class="section-desc">
+            Daftar di bawah tersinkronisasi langsung dengan kolom pencarian dan filter kategori. Klik judul kolom untuk mengurutkan data.
+          </p>
+        </div>
+
+        <div class="table-card">
+          <div class="table-toolbar">
+            <div class="table-toolbar-meta">
+              <span class="active-filter-chip" id="table-filter-badge">Filter: Semua</span>
+              <span class="table-count" id="table-count">3 baris</span>
+            </div>
+            <p class="table-hint">Klik kolom untuk mengurutkan · Pada ponsel tampil sebagai kartu ringkas</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="destination-table" id="destination-table">
+              <caption class="sr-only">Tabel pilihan destinasi wisata pesisir di Tanjungpinang dan Bintan</caption>
+              <thead>
+                <tr>
+                  <th scope="col" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="name">
+                      <span>Destinasi</span>
+                      <span class="sort-indicator" aria-hidden="true"></span>
+                    </button>
+                  </th>
+                  <th scope="col" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="category">
+                      <span>Kategori</span>
+                      <span class="sort-indicator" aria-hidden="true"></span>
+                    </button>
+                  </th>
+                  <th scope="col" aria-sort="none">
+                    <button type="button" class="sort-btn" data-sort="mainInfo">
+                      <span>Informasi utama</span>
+                      <span class="sort-indicator" aria-hidden="true"></span>
+                    </button>
+                  </th>
+                  <th scope="col" class="col-actions">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="table-body">
+                <tr>
+                  <td data-label="Destinasi">
+                    <div class="table-dest">
+                      <strong>Pantai Trikora</strong>
+                      <span>Bintan</span>
+                    </div>
+                  </td>
+                  <td data-label="Kategori"><span class="badge badge-alam">Alam</span></td>
+                  <td data-label="Informasi utama">Aktivitas pantai</td>
+                  <td data-label="Aksi" class="td-actions">
+                    <button type="button" class="btn-table" data-open-modal="pantai-trikora">Detail</button>
+                    <button type="button" class="btn-table btn-table-accent" data-inquire="Pantai Trikora">Tanya rute</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Destinasi">
+                    <div class="table-dest">
+                      <strong>Pulau Penyengat</strong>
+                      <span>Tanjungpinang</span>
+                    </div>
+                  </td>
+                  <td data-label="Kategori"><span class="badge badge-budaya">Budaya</span></td>
+                  <td data-label="Informasi utama">Sejarah dan budaya</td>
+                  <td data-label="Aksi" class="td-actions">
+                    <button type="button" class="btn-table" data-open-modal="pulau-penyengat">Detail</button>
+                    <button type="button" class="btn-table btn-table-accent" data-inquire="Pulau Penyengat">Tanya rute</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Destinasi">
+                    <div class="table-dest">
+                      <strong>Teluk Bakau</strong>
+                      <span>Bintan</span>
+                    </div>
+                  </td>
+                  <td data-label="Kategori"><span class="badge badge-ekowisata">Ekowisata</span></td>
+                  <td data-label="Informasi utama">Lingkungan pesisir</td>
+                  <td data-label="Aksi" class="td-actions">
+                    <button type="button" class="btn-table" data-open-modal="teluk-bakau">Detail</button>
+                    <button type="button" class="btn-table btn-table-accent" data-inquire="Teluk Bakau">Tanya rute</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-empty" id="table-empty" hidden>
+            <p>Tidak ada destinasi yang sesuai dengan pencarian atau filter saat ini.</p>
+            <button type="button" class="btn btn-soft btn-sm" data-reset-all>Tampilkan Semua Destinasi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info Akses & Tips Kunjungan -->
+    <section id="akses" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Panduan Singkat</p>
+            <h2 class="section-title">Persiapan Sebelum Berkunjung</h2>
+          </div>
+          <p class="section-desc">
+            Ringkasan informasi umum untuk membantu pengunjung menyusun rencana perjalanan pesisir yang nyaman.
+          </p>
+        </div>
+
+        <div class="tips-grid">
+          <article class="tip-card">
+            <div class="tip-icon tip-icon-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 17l4-10 4 6 4-4 4 8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="8" cy="7" r="1.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Rute &amp; Akses Kawasan</h3>
+            <p>Kombinasikan jalur darat menuju Pantai Trikora serta Teluk Bakau dengan akses perahu penyeberangan ke Pulau Penyengat dari Tanjungpinang.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-icon tip-icon-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.9"/>
+                <path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Waktu Kunjungan Nyaman</h3>
+            <p>Datang pada pagi hari atau menjelang sore agar aktivitas pantai, wisata heritage, dan jelajah mangrove berlangsung lebih sejuk.</p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-icon tip-icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M16 11a3 3 0 100-6 3 3 0 000 6zM8 12a3.5 3.5 0 100-7 3.5 3.5 0 000 7z" stroke="currentColor" stroke-width="1.9"/>
+                <path d="M2.5 19.5c.8-3 3.1-4.8 5.5-4.8s4.7 1.8 5.5 4.8M14 15.2c2.2-.3 4.7 1 5.5 4.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Kunjungan Rombongan</h3>
+            <p>Untuk agenda sekolah, kampus, atau komunitas, kirimkan perkiraan tanggal dan jumlah peserta melalui formulir minat di bawah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulir Minat -->
+    <section id="formulir" class="section section-form">
+      <div class="container">
+        <div class="form-layout">
+          <div class="form-intro">
+            <p class="section-eyebrow">Formulir Minat</p>
+            <h2 class="section-title">Tanyakan Rute &amp; Rencana Kunjungan</h2>
+            <p class="form-intro-text">
+              Pilih topik pertanyaan yang paling sesuai atau langsung isi formulir di samping. Tim pengelola wisata siap membantu informasi dasar kawasan Tanjungpinang dan Bintan.
+            </p>
+
+            <div class="topic-selector-list" role="group" aria-label="Pilih cepat topik pertanyaan">
+              <button type="button" class="topic-option" data-select-topic="Informasi rute">
+                <span class="topic-option-badge">01</span>
+                <span class="topic-option-copy">
+                  <strong>Informasi rute</strong>
+                  <span>Jalur darat, dermaga penyeberangan, dan estimasi waktu tempuh.</span>
+                </span>
+              </button>
+
+              <button type="button" class="topic-option" data-select-topic="Kunjungan rombongan">
+                <span class="topic-option-badge">02</span>
+                <span class="topic-option-copy">
+                  <strong>Kunjungan rombongan</strong>
+                  <span>Rencana perjalanan sekolah, komunitas, atau wisata keluarga besar.</span>
+                </span>
+              </button>
+
+              <button type="button" class="topic-option" data-select-topic="Kerja sama">
+                <span class="topic-option-badge">03</span>
+                <span class="topic-option-copy">
+                  <strong>Kerja sama</strong>
+                  <span>Kolaborasi dokumentasi, edukasi lingkungan, atau promosi pesisir.</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="simulation-note">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M10 9v4.5M10 6.4h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <p>Seluruh data pada skenario ini merupakan <strong>data simulasi praktikum</strong>. Pengiriman formulir hanya diproses secara lokal di peramban Anda.</p>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="inquiry-form" novalidate>
+              <div class="form-head">
+                <h3>Kirim Pertanyaan Anda</h3>
+                <p>Semua kolom bertanda <span aria-hidden="true">*</span><span class="sr-only">bintang</span> wajib diisi.</p>
+              </div>
+
+              <div class="field-group">
+                <label for="nama">Nama <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="nama"
+                  name="nama"
+                  placeholder="Contoh: Nadia Putri"
+                  autocomplete="name"
+                  required
+                >
+                <p class="field-error" id="error-nama" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label for="email">Email <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Contoh: nadia.putri@email.com"
+                  autocomplete="email"
+                  required
+                >
+                <p class="field-error" id="error-email" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label for="topik">Topik <span class="req">*</span></label>
+                <div class="select-wrap">
+                  <select id="topik" name="topik" required>
+                    <option value="">Pilih topik pertanyaan...</option>
+                    <option value="Informasi rute">Informasi rute</option>
+                    <option value="Kunjungan rombongan">Kunjungan rombongan</option>
+                    <option value="Kerja sama">Kerja sama</option>
+                  </select>
+                  <svg class="select-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <p class="field-error" id="error-topik" role="alert" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <div class="label-row">
+                  <label for="pesan">Pesan <span class="req">*</span></label>
+                  <span class="char-counter" id="char-counter">0 / 400</span>
+                </div>
+                <textarea
+                  id="pesan"
+                  name="pesan"
+                  rows="4"
+                  maxlength="400"
+                  placeholder="Tuliskan destinasi yang ingin dikunjungi, perkiraan jadwal, atau pertanyaan Anda..."
+                  required
+                ></textarea>
+                <p class="field-error" id="error-pesan" role="alert" hidden></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                Kirim Formulir Minat
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M17.5 3.5L9.2 11.8M17.5 3.5l-5.2 14-3.1-5.7-5.7-3.1 14-5.2z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Tampilan Berhasil (Simulasi) -->
+            <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M8 12.4l2.7 2.7 5.5-5.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Pertanyaan Berhasil Disimulasikan</h3>
+              <p class="success-lead">Terima kasih, <strong id="success-name">Pengunjung</strong>. Ringkasan pesan Anda telah tercatat secara lokal untuk simulasi praktikum:</p>
+              <dl class="success-summary" id="success-summary"></dl>
+              <button type="button" class="btn btn-soft btn-block" id="send-another">Kirim Pertanyaan Lain</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="#beranda">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" rx="10" fill="#136572"/>
+                <circle cx="24.5" cy="11.5" r="4" fill="#E6B24A"/>
+                <path d="M5 21.5C9.5 16.8 14 16.8 18 21.5C22 26.2 26.5 25.5 31 20.5" stroke="#8BD7D0" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M5 26.5C9.5 22.8 14 22.8 18 26.5C22 30.2 26.5 29.8 31 25.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-copy">
+              <span class="brand-name">Jelajah Wisata Pesisir</span>
+              <span class="brand-sub">Tanjungpinang &amp; Bintan</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Portal informasi simulasi untuk mengenal pilihan wisata alam, budaya, dan ekowisata pesisir di Kepulauan Riau.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="#beranda">Bagian Pembuka</a></li>
+            <li><a href="#destinasi">Tiga Kartu Informasi</a></li>
+            <li><a href="#pilihan">Pilihan Destinasi</a></li>
+            <li><a href="#formulir">Formulir Minat</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Catatan Simulasi</h4>
+          <p class="footer-note">
+            <em>Seluruh data pada skenario ini merupakan data simulasi praktikum.</em>
+          </p>
+          <p class="footer-tag">Tipe D · Website Informasi Wisata Pesisir</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Jelajah Wisata Pesisir · UAS Praktikum Perancangan Web</p>
+        <a href="#beranda" class="back-top">Kembali ke atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Destinasi -->
+  <div class="modal" id="destination-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" data-close-modal aria-label="Tutup jendela detail">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="">
+        <span id="modal-badge" class="badge modal-badge">Alam</span>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-location" id="modal-location">Bintan</p>
+        <h3 class="modal-title" id="modal-title">Nama Destinasi</h3>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-specs">
+          <div class="modal-spec">
+            <span>Informasi utama</span>
+            <strong id="modal-main-info">—</strong>
+          </div>
+          <div class="modal-spec">
+            <span>Estimasi durasi</span>
+            <strong id="modal-duration">—</strong>
+          </div>
+          <div class="modal-spec">
+            <span>Waktu disarankan</span>
+            <strong id="modal-best-time">—</strong>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h4>Daya Tarik &amp; Aktivitas (Simulasi)</h4>
+          <ul id="modal-highlights" class="modal-list"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Gambaran Rute Umum (Simulasi)</h4>
+          <p id="modal-route" class="modal-route"></p>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modal-inquire-btn">Tanya Rute Destinasi Ini</button>
+          <button type="button" class="btn btn-outline" data-close-modal>Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
